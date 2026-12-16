@@ -5,11 +5,10 @@ An interactive two-page **Power BI** dashboard analyzing student academic perfor
 ## Dashboard Preview
 
 ### Academic Performance
-![Academic Performance](assets/academic-performance.png)
+![Academic Performance](assets/Academic%20Performance%20dashboard.png)
 
 ### Resource Allocation & Gaps
-![Resource Allocation & Gaps](assets/resource-allocation-gaps.png)
-
+![Resource Allocation & Gaps](assets/Resource%20Allocation%20%26%20Gaps%20dashboard.png)
 ## Dashboard Pages
 
 ### 1. Academic Performance
